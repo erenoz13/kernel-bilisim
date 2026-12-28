@@ -62,7 +62,7 @@ header .btn{min-height:44px;padding:8px 18px;font-size:16px}
 </style>
 <header><div class="in">
  <a class="brand" href="#top"><img src="mark.svg" width="42" height="42" alt="">Kernel Bilişim</a>
- <nav id="nav"><a href="#hizmetler">Hizmetler</a><a href="#gun">Bir gün</a><a href="#surec">Süreç</a><a href="#iller">81 il</a><a href="#iletisim">İletişim</a></nav>
+ <nav id="nav"><a href="#hizmetler">Hizmetler</a><a href="#isler">İşler</a><a href="#gun">Bir gün</a><a href="#surec">Süreç</a><a href="#iller">81 il</a><a href="#iletisim">İletişim</a></nav>
  <a class="btn cta" href="#iletisim">Teklif alın</a>
  <button class="btn" id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
 </div></header>
@@ -149,6 +149,25 @@ h1{font-size:clamp(35px,4.9vw,64px)}
   <ul><li style="--d:0">API entegrasyonları</li><li style="--d:1">E-ticaret ve muhasebe bağlantıları</li><li style="--d:2">CRM ve ERP aktarımları</li><li style="--d:3">Özel yazılım geliştirme</li></ul></div></div></div></div></article>
  </div>
 </section>
+
+<style>
+.isler{padding-block:clamp(64px,9vw,120px)}
+.isler .bas{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:end;margin-bottom:clamp(28px,4vw,52px)}
+.isler ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.4vw,48px)}
+.isler li a{display:block;text-decoration:none}
+.isler img{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:18px;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.isler li a:hover img{transform:translateY(-6px)}
+.isler li a:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.isler li p{margin-top:8px;color:var(--soft)}
+@media(max-width:760px){.isler ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="isler" id="isler"><div class="in">
+ <div class="bas"><h2 class="split">Yayındaki işlerimiz</h2><a class="btn" href="portfolyo.html">Tüm işleri görün</a></div>
+ <ul>
+  <li><a href="https://www.tanertuni.com" target="_blank" rel="noopener"><img src="is-tanertuni.svg" width="1000" height="625" alt="" loading="lazy"><h3>TANerTUNİ</h3><p>Mut'ta bir restoran. Menüden verilen sipariş sisteme kaydolur, WhatsApp'a hazır düşer.</p></a></li>
+  <li><a href="https://bydarbijuteri.com" target="_blank" rel="noopener"><img src="is-edbydar.svg" width="1000" height="625" alt="" loading="lazy"><h3>ED By Dar Bijuteri</h3><p>İstanbul'da bir bijuteri mağazası. Kartla ödeme, sipariş takibi ve yönetim paneli.</p></a></li>
+ </ul>
+</div></section>
 
 <style>
 .gun{background:var(--g,var(--sky))}
@@ -251,7 +270,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:0 26px}footer ul a{display:flex;align-
  <dl class="yol"><div><dt>WhatsApp</dt><dd><a href="https://wa.me/905377931386" target="_blank" rel="noopener">0537 793 13 86</a></dd></div><div><dt>E-posta</dt><dd><a href="mailto:eozguler47@gmail.com">eozguler47@gmail.com</a></dd></div><div><dt>Instagram</dt><dd><a href="https://instagram.com/kernelbilisim" target="_blank" rel="noopener">@kernelbilisim</a></dd></div></dl>
 </div></section>
 </main>
-<footer><div class="in"><img src="logo.svg" width="190" height="190" alt="Kernel Bilişim logosu"><div><ul><li><a href="#hizmetler">Hizmetler</a></li><li><a href="#gun">Bir gün</a></li><li><a href="#surec">Süreç</a></li><li><a href="#iller">81 il</a></li><li><a href="#iletisim">İletişim</a></li></ul><p>© <span id="yil">2026</span> Kernel Bilişim. Tüm hakları saklıdır.</p></div></div></footer>
+<footer><div class="in"><img src="logo.svg" width="190" height="190" alt="Kernel Bilişim logosu"><div><ul><li><a href="#hizmetler">Hizmetler</a></li><li><a href="portfolyo.html">İşler</a></li><li><a href="#gun">Bir gün</a></li><li><a href="#surec">Süreç</a></li><li><a href="#iller">81 il</a></li><li><a href="#iletisim">İletişim</a></li></ul><p>© <span id="yil">2026</span> Kernel Bilişim. Tüm hakları saklıdır.</p></div></div></footer>
 <a class="wa" href="https://wa.me/905377931386" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24" width="32" height="32" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.040-.38-1.980-1.220-.73-.65-1.230-1.460-1.370-1.710-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.340-.76-1.840-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.070s.89 2.400 1.010 2.560c.12.17 1.750 2.670 4.230 3.740.59.26 1.050.41 1.410.52.59.19 1.130.16 1.560.1.48-.07 1.460-.6 1.670-1.180.21-.58.21-1.070.14-1.180-.06-.1-.22-.16-.47-.29z"/></svg></a>
 
 <script src="site.js"></script>
